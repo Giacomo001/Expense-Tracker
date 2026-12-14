@@ -6,7 +6,7 @@ A full-stack personal finance management application built with **.NET 10** and 
 [![Angular](https://img.shields.io/badge/Angular-21-DD0031?style=flat&logo=angular)](https://angular.dev/)
 [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-16-4169E1?style=flat&logo=postgresql&logoColor=white)](https://www.postgresql.org/)
 [![Docker](https://img.shields.io/badge/Docker-Compose-2496ED?style=flat&logo=docker&logoColor=white)](https://www.docker.com/)
-[![License](https://img.shields.io/badge/License-Proprietary-red.svg)]()
+[![License](https://img.shields.io/badge/license-MIT-blue)]()
 [![Last Commit](https://img.shields.io/github/last-commit/Giacomo001/expense-tracker)]()
 
 > ⚠️ This is a personal learning/portfolio project, currently under active development. Not intended for production use. Backend and frontend implementation are complete — testing phase in progress on both layers.
