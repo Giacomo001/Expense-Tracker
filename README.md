@@ -237,10 +237,4 @@ The solution is split by Clean Architecture layer:
 - [x] Backend Unit Tests
 - [x] Frontend — Angular
 - [x] Frontend Unit Tests
-- [ ] Integration Tests
-
----
-
-## License
-
-Proprietary software. All rights reserved. Copying, distribution, or modification without explicit authorization from the repository owner is prohibited.
+- [x] Integration Tests
